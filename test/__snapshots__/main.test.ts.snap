@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`Snapshot 1`] = `
 {
@@ -26,7 +26,7 @@ exports[`Snapshot 1`] = `
           "S3Bucket": {
             "Fn::Sub": "cdk-hnb659fds-assets-\${AWS::AccountId}-\${AWS::Region}",
           },
-          "S3Key": "b7887d4f8b4aa1b7ee4447a8d041cc2f725d0e5e5642c52dd84b8df679e9784f.zip",
+          "S3Key": "[HASH REMOVED]",
         },
         "Environment": {
           "Variables": {
@@ -44,7 +44,7 @@ exports[`Snapshot 1`] = `
             "Arn",
           ],
         },
-        "Runtime": "nodejs22.x",
+        "Runtime": "nodejs26.x",
         "Timeout": 60,
       },
       "Type": "AWS::Lambda::Function",

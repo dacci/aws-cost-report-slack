@@ -1,5 +1,5 @@
-import type { MrkdwnElement, PlainTextElement } from '@slack/types';
 import type { DateInterval, Group } from '@aws-sdk/client-cost-explorer';
+import type { MrkdwnElement, PlainTextElement } from '@slack/types';
 
 export interface CostGroup {
   key: string;

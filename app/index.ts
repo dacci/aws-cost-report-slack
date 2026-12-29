@@ -1,7 +1,7 @@
 import type { ScheduledHandler } from 'aws-lambda';
 
+import { CostExplorerClient, GetCostAndUsageCommand, Granularity } from '@aws-sdk/client-cost-explorer';
 import { IncomingWebhook, IncomingWebhookSendArguments } from '@slack/webhook';
-import { CostExplorerClient, GetCostAndUsageCommand } from '@aws-sdk/client-cost-explorer';
 import * as utils from './utils';
 
 const { WEBHOOK_URL, GRANULARITY } = process.env;
@@ -13,7 +13,7 @@ export const handler: ScheduledHandler = async () => {
   const groups = await explorer
     .send(new GetCostAndUsageCommand({
       TimePeriod: utils.getTimePeriod(GRANULARITY ?? ''),
-      Granularity: GRANULARITY,
+      Granularity: GRANULARITY as Granularity,
       Metrics: [
         'AmortizedCost',
       ],
